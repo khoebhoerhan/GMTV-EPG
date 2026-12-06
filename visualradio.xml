@@ -280,30 +280,30 @@
     <desc>Program Saturdate setiap Sabtu wajib kamu dengerin bareng Salma, karena banyak info update yang wajib kamu tau biar kamu gak kudet Insan Muda.</desc>
     <icon src="https://iili.io/npUI1Wl.jpg"/>
   </programme>
-  <programme start="20261205150000 +0700" stop="20261205180000 +0700" channel="Ardan">
+  <programme start="20261212150000 +0700" stop="20261212180000 +0700" channel="Ardan">
     <title>Live From</title>
     <desc>Dua wanita cantik ini bakal siaran live di tempat-tempat seru di seputar Bandung mulai dari kuliner dan yang seru lainnya </desc>
     <icon src="https://iili.io/npUIWg9.jpg"/>
   </programme>
-  <programme start="20261205180000 +0700" stop="20261205200000 +0700" channel="Ardan">
+  <programme start="20261212180000 +0700" stop="20261212200000 +0700" channel="Ardan">
     <title>YXGY (Ya Kali Ga Yapping)</title>
     <desc>Yapping bareng Pamungkas di malam Minggu</desc>
   </programme>
-  <programme start="20261205200000 +0700" stop="20261205220000 +0700" channel="Ardan">
+  <programme start="20261212200000 +0700" stop="20261212220000 +0700" channel="Ardan">
     <title>Ardan Shockaholic</title>
     <desc>Program yang dipandu DJ terbaik buat nemenin malam Minggu kamu Insan Muda</desc>
     <icon src="https://iili.io/npUIwOb.jpg"/>
   </programme>
-  <programme start="20261205220000 +0700" stop="20261206000000 +0700" channel="Ardan">
+  <programme start="20261212220000 +0700" stop="20261213000000 +0700" channel="Ardan">
     <title>Ardan Nembak</title>
     <desc>Program untuk menyatakan cinta (nembak) pada gebetan. Bareng Lintang, acara ini dijamin bikin senyum-senyum. Penembakan yang tidak bisa ditebak, kadang romantis, kocak sampai menyedihkan di Ardan Nembak!</desc>
     <icon src="https://iili.io/npUIezx.jpg"/>
   </programme>
-  <programme start="20261206000000 +0700" stop="20261206050000 +0700" channel="Ardan">
+  <programme start="20261213000000 +0700" stop="20261213050000 +0700" channel="Ardan">
     <title>Cool and Lovely Tunes</title>
     <desc>Lagu-lagu cool and lovely yang nemenin kamu dini hari.</desc>
   </programme>
-  <programme start="20261206050000 +0700" stop="20261206080000 +0700" channel="Ardan">
+  <programme start="20261213050000 +0700" stop="20261213080000 +0700" channel="Ardan">
     <title>Bis Sekolah</title>
     <desc>Bis Sekolah kasih kamu keseruan info seputar anak-anak sekolah</desc>
     <icon src="https://iili.io/npUIaOG.jpg"/>
@@ -708,32 +708,32 @@
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261205131500 +0700" stop="20261206000000 +0700" channel="Suara Surabaya">
+  <programme start="20261212131500 +0700" stop="20261213000000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261206000000 +0700" stop="20261206001500 +0700" channel="Suara Surabaya">
+  <programme start="20261213000000 +0700" stop="20261213001500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261206001500 +0700" stop="20261206050000 +0700" channel="Suara Surabaya">
+  <programme start="20261213001500 +0700" stop="20261213050000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261206050000 +0700" stop="20261206053000 +0700" channel="Suara Surabaya">
+  <programme start="20261213050000 +0700" stop="20261213053000 +0700" channel="Suara Surabaya">
     <title>Renungan Fajar</title>
     <desc>Renungan Fajar adalah program perbincangan keislaman yang menemani pendengar mengawali pagi dengan pembahasan seputar ajaran Islam, nilai-nilai kehidupan, dan refleksi spiritual. Program ini menghadirkan inspirasi dan pencerahan untuk memulai hari dengan semangat dan keberkahan.</desc>
     <icon src="https://iili.io/nptJolI.png"/>
   </programme>
-  <programme start="20261206053000 +0700" stop="20261206060000 +0700" channel="Suara Surabaya">
+  <programme start="20261213053000 +0700" stop="20261213060000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261206060000 +0700" stop="20261206061500 +0700" channel="Suara Surabaya">
+  <programme start="20261213060000 +0700" stop="20261213061500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
