@@ -6,16 +6,16 @@
     <channel id="Suara Surabaya">
     <display-name>Suara Surabaya</display-name>
   </channel>
-  <programme start="20261214000000 +0700" stop="20261214040000 +0700" channel="Ardan">
+  <programme start="20261221000000 +0700" stop="20261221040000 +0700" channel="Ardan">
     <title>Cool and Lovely Tunes</title>
     <desc>Lagu-lagu cool and lovely yang nemenin kamu dini hari.</desc>
   </programme>
-  <programme start="20261214040000 +0700" stop="20261214050000 +0700" channel="Ardan">
+  <programme start="20261221040000 +0700" stop="20261221050000 +0700" channel="Ardan">
     <title>Nuansa Pagi</title>
     <desc>Nuansa Pagi hadir dari Senin-Sabtu jam 04:00-05:00 pagi, sebagai program rohani yang bertujuan menjadi program yang mengajak Insan Muda agar lebih bisa memahami agama dengan baik serta bisa berdiskusi bersama Ustad Ibnu atau Ustad Sofyan seputar agama.</desc>
     <icon src="https://iili.io/npv7WGV.jpg"/>
   </programme>
-  <programme start="20261214050000 +0700" stop="20261214060000 +0700" channel="Ardan">
+  <programme start="20261221050000 +0700" stop="20261221060000 +0700" channel="Ardan">
     <title>School and Lovely Show</title>
     <desc>Program mengawali pagi kamu Insan Muda ditemani squad dari Ardan School nih yang bakal kasih kamu info update seputar sekolahan dan update info lainnya juga request lagu kesukaan kamu pastinya.</desc>
     <icon src="https://iili.io/npv7j3P.jpg"/>
@@ -25,198 +25,198 @@
     <desc>Cipaganti program radio terbaik nih bareng Rara dan Gesa, bakal bikin pagi kamu lebih semangat.</desc>
     <icon src="https://iili.io/npv7lyu.jpg"/>
   </programme>
-  <programme start="20261214090000 +0700" stop="20261214120000 +0700" channel="Ardan">
+  <programme start="20261221090000 +0700" stop="20261221120000 +0700" channel="Ardan">
     <title>Ardanesia</title>
     <desc>Program request lagu berbahasa Indonesia selama 3 jam penuh. Bareng Awa, Naomi, Rein, Pamungkas atau Salma  bergantian setiap Senin-Jumat dijamin bikin pagi ke siang kamu fresh banget.</desc>
     <icon src="https://iili.io/npv7Y37.jpg"/>
   </programme>
-  <programme start="20261214120000 +0700" stop="20261214150000 +0700" channel="Ardan">
+  <programme start="20261221120000 +0700" stop="20261221150000 +0700" channel="Ardan">
     <title>LDR (Lunch Date Relationship)</title>
     <desc>Lunch Date Relationship, program request lagu berbahasa asing (Inggris–Korea) yang dijamin bikin seger menemani makan siang. Bareng Adin penyiar cantik setiap Senin-Jumat yang siap ngajakin kamu ngedate dengan lagu dan flash news seputaran showbiz luar negeri.</desc>
     <icon src="https://iili.io/npv7aa9.jpg"/>
   </programme>
-  <programme start="20261214150000 +0700" stop="20261214180000 +0700" channel="Ardan">
+  <programme start="20261221150000 +0700" stop="20261221180000 +0700" channel="Ardan">
     <title>Hegarmanah (Heboh Segar Ngeunah)</title>
     <desc>Program sore paling heboh di Bandung. Sore harinya kamu bakalan ditemenin sama dua penyiar yang bikin kamu gak berhenti ketawa. Pokoknya Dimasta dan Lintang siap bikin sore harinya kamu HEBOH, SEGAR, NGEUNAH deh!</desc>
     <icon src="https://iili.io/npv71Tb.jpg"/>
   </programme>
-  <programme start="20261214180000 +0700" stop="20261214220000 +0700" channel="Ardan">
+  <programme start="20261221180000 +0700" stop="20261221220000 +0700" channel="Ardan">
     <title>Riauw (Rikues Lah Yauw)</title>
     <desc>Program Request Primetime jam 6 sampai 10 malem bareng Iqbal yang muterin lagu lagu request Insan Muda via chat dan juga telepon. Selain request, RIAUW juga menyuguhkan konten cerita seram atau kisah kriminal di RIAUW Horror Story setiap Kamis dan rekomendasi lagu baru di RIAUW Anak Baru setiap Jumat.</desc>
     <icon src="https://iili.io/npv7VCQ.jpg"/>
   </programme>
-  <programme start="20261214220000 +0700" stop="20261215000000 +0700" channel="Ardan">
+  <programme start="20261221220000 +0700" stop="20261222000000 +0700" channel="Ardan">
     <title>Bandung Banget</title>
     <desc>Semua tentang Bandung ada disini jadi yang mau tau bandung wajib banget dengerin Salma setiap Senin malam, selain info seru seputar Bandung juga ditemanin lagu-lagu enak pastinya.</desc>
     <icon src="https://iili.io/np8KwHN.jpg"/>
   </programme>
-  <programme start="20261215000000 +0700" stop="20261215020000 +0700" channel="Ardan">
+  <programme start="20261222000000 +0700" stop="20261222020000 +0700" channel="Ardan">
     <title>Siliwangi (Siapin Selimut Wangi)</title>
     <desc>Tengah malem, sambil ngejemput rasa ngantuk, kamu bakal diajak buat curhat sambil diputerin lagu-lagu yang cool and lovely di SILIWANGI, Siapin Selimut Wangi.</desc>
     <icon src="https://iili.io/np8KXlR.jpg"/>
   </programme>
-  <programme start="20261215020000 +0700" stop="20261215040000 +0700" channel="Ardan">
+  <programme start="20261222020000 +0700" stop="20261222040000 +0700" channel="Ardan">
     <title>Cool and Lovely Tunes</title>
     <desc>Lagu-lagu cool and lovely yang nemenin kamu dini hari.</desc>
   </programme>
-  <programme start="20261215040000 +0700" stop="20261215050000 +0700" channel="Ardan">
+  <programme start="20261222040000 +0700" stop="20261222050000 +0700" channel="Ardan">
     <title>Nuansa Pagi</title>
     <desc>Nuansa Pagi hadir dari Senin-Sabtu jam 04:00-05:00 pagi, sebagai program rohani yang bertujuan menjadi program yang mengajak Insan Muda agar lebih bisa memahami agama dengan baik serta bisa berdiskusi bersama Ustad Ibnu atau Ustad Sofyan seputar agama.</desc>
     <icon src="https://iili.io/npv7WGV.jpg"/>
   </programme>
-  <programme start="20261215050000 +0700" stop="20261215060000 +0700" channel="Ardan">
+  <programme start="20261222050000 +0700" stop="20261222060000 +0700" channel="Ardan">
     <title>School and Lovely Show</title>
     <desc>Program mengawali pagi kamu Insan Muda ditemani squad dari Ardan School nih yang bakal kasih kamu info update seputar sekolahan dan update info lainnya juga request lagu kesukaan kamu pastinya.</desc>
     <icon src="https://iili.io/npv7j3P.jpg"/>
   </programme>
-  <programme start="20261215060000 +0700" stop="20261215090000 +0700" channel="Ardan">
+  <programme start="20261222060000 +0700" stop="20261222090000 +0700" channel="Ardan">
     <title>Cipaganti (Cinta Pagi di Bandung City)</title>
     <desc>Cipaganti program radio terbaik nih bareng Rara dan Gesa, bakal bikin pagi kamu lebih semangat.</desc>
     <icon src="https://iili.io/npv7lyu.jpg"/>
   </programme>
-  <programme start="20261215090000 +0700" stop="20261215120000 +0700" channel="Ardan">
+  <programme start="20261222090000 +0700" stop="20261222120000 +0700" channel="Ardan">
     <title>Ardanesia</title>
     <desc>Program request lagu berbahasa Indonesia selama 3 jam penuh. Bareng Awa, Naomi, Rein, Pamungkas atau Salma  bergantian setiap Senin-Jumat dijamin bikin pagi ke siang kamu fresh banget.</desc>
     <icon src="https://iili.io/npv7Y37.jpg"/>
   </programme>
-  <programme start="20261215120000 +0700" stop="20261215150000 +0700" channel="Ardan">
+  <programme start="20261222120000 +0700" stop="20261222150000 +0700" channel="Ardan">
     <title>LDR (Lunch Date Relationship)</title>
     <desc>Lunch Date Relationship, program request lagu berbahasa asing (Inggris–Korea) yang dijamin bikin seger menemani makan siang. Bareng Adin penyiar cantik setiap Senin-Jumat yang siap ngajakin kamu ngedate dengan lagu dan flash news seputaran showbiz luar negeri.</desc>
     <icon src="https://iili.io/npv7aa9.jpg"/>
   </programme>
-  <programme start="20261215150000 +0700" stop="20261215180000 +0700" channel="Ardan">
+  <programme start="20261222150000 +0700" stop="20261222180000 +0700" channel="Ardan">
     <title>Hegarmanah (Heboh Segar Ngeunah)</title>
     <desc>Program sore paling heboh di Bandung. Sore harinya kamu bakalan ditemenin sama dua penyiar yang bikin kamu gak berhenti ketawa. Pokoknya Dimasta dan Lintang siap bikin sore harinya kamu HEBOH, SEGAR, NGEUNAH deh!</desc>
     <icon src="https://iili.io/npv71Tb.jpg"/>
   </programme>
-  <programme start="20261215180000 +0700" stop="20261215220000 +0700" channel="Ardan">
+  <programme start="20261222180000 +0700" stop="20261222220000 +0700" channel="Ardan">
     <title>Riauw (Rikues Lah Yauw)</title>
     <desc>Program Request Primetime jam 6 sampai 10 malem bareng Iqbal yang muterin lagu lagu request Insan Muda via chat dan juga telepon. Selain request, RIAUW juga menyuguhkan konten cerita seram atau kisah kriminal di RIAUW Horror Story setiap Kamis dan rekomendasi lagu baru di RIAUW Anak Baru setiap Jumat.</desc>
     <icon src="https://iili.io/npv7VCQ.jpg"/>
   </programme>
-  <programme start="20261215220000 +0700" stop="20261216000000 +0700" channel="Ardan">
+  <programme start="20261222220000 +0700" stop="20261223000000 +0700" channel="Ardan">
     <title>Asian Delight</title>
     <desc>Para pecinta KPOP wajib banget dengerin program satu ini karna Keefe bakal kasih kamu info dan lagu-lagu terbaik buat kamu Insan Muda.</desc>
     <icon src="https://iili.io/np8MTX9.jpg"/>
   </programme>
-  <programme start="20261216000000 +0700" stop="20261216020000 +0700" channel="Ardan">
+  <programme start="20261223000000 +0700" stop="20261223020000 +0700" channel="Ardan">
     <title>Siliwangi (Siapin Selimut Wangi)</title>
     <desc>Tengah malem, sambil ngejemput rasa ngantuk, kamu bakal diajak buat curhat sambil diputerin lagu-lagu yang cool and lovely di SILIWANGI, Siapin Selimut Wangi.</desc>
     <icon src="https://iili.io/np8KXlR.jpg"/>
   </programme>
-  <programme start="20261216020000 +0700" stop="20261216040000 +0700" channel="Ardan">
+  <programme start="20261223020000 +0700" stop="20261223040000 +0700" channel="Ardan">
     <title>Cool and Lovely Tunes</title>
     <desc>Lagu-lagu cool and lovely yang nemenin kamu dini hari.</desc>
   </programme>
-  <programme start="20261216040000 +0700" stop="20261216050000 +0700" channel="Ardan">
+  <programme start="20261223040000 +0700" stop="20261223050000 +0700" channel="Ardan">
     <title>Nuansa Pagi</title>
     <desc>Nuansa Pagi hadir dari Senin-Sabtu jam 04:00-05:00 pagi, sebagai program rohani yang bertujuan menjadi program yang mengajak Insan Muda agar lebih bisa memahami agama dengan baik serta bisa berdiskusi bersama Ustad Ibnu atau Ustad Sofyan seputar agama.</desc>
     <icon src="https://iili.io/npv7WGV.jpg"/>
   </programme>
-  <programme start="20261216050000 +0700" stop="20261216060000 +0700" channel="Ardan">
+  <programme start="20261223050000 +0700" stop="20261223060000 +0700" channel="Ardan">
     <title>School and Lovely Show</title>
     <desc>Program mengawali pagi kamu Insan Muda ditemani squad dari Ardan School nih yang bakal kasih kamu info update seputar sekolahan dan update info lainnya juga request lagu kesukaan kamu pastinya.</desc>
     <icon src="https://iili.io/npv7j3P.jpg"/>
   </programme>
-  <programme start="20261216060000 +0700" stop="20261216090000 +0700" channel="Ardan">
+  <programme start="20261223060000 +0700" stop="20261223090000 +0700" channel="Ardan">
     <title>Cipaganti (Cinta Pagi di Bandung City)</title>
     <desc>Cipaganti program radio terbaik nih bareng Rara dan Gesa, bakal bikin pagi kamu lebih semangat.</desc>
     <icon src="https://iili.io/npv7lyu.jpg"/>
   </programme>
-  <programme start="20261216090000 +0700" stop="20261216120000 +0700" channel="Ardan">
+  <programme start="20261223090000 +0700" stop="20261223120000 +0700" channel="Ardan">
     <title>Ardanesia</title>
     <desc>Program request lagu berbahasa Indonesia selama 3 jam penuh. Bareng Awa, Naomi, Rein, Pamungkas atau Salma  bergantian setiap Senin-Jumat dijamin bikin pagi ke siang kamu fresh banget.</desc>
     <icon src="https://iili.io/npv7Y37.jpg"/>
   </programme>
-  <programme start="20261216120000 +0700" stop="20261216150000 +0700" channel="Ardan">
+  <programme start="20261223120000 +0700" stop="20261223150000 +0700" channel="Ardan">
     <title>LDR (Lunch Date Relationship)</title>
     <desc>Lunch Date Relationship, program request lagu berbahasa asing (Inggris–Korea) yang dijamin bikin seger menemani makan siang. Bareng Adin penyiar cantik setiap Senin-Jumat yang siap ngajakin kamu ngedate dengan lagu dan flash news seputaran showbiz luar negeri.</desc>
     <icon src="https://iili.io/npv7aa9.jpg"/>
   </programme>
-  <programme start="20261216150000 +0700" stop="20261216180000 +0700" channel="Ardan">
+  <programme start="20261223150000 +0700" stop="20261223180000 +0700" channel="Ardan">
     <title>Hegarmanah (Heboh Segar Ngeunah)</title>
     <desc>Program sore paling heboh di Bandung. Sore harinya kamu bakalan ditemenin sama dua penyiar yang bikin kamu gak berhenti ketawa. Pokoknya Dimasta dan Lintang siap bikin sore harinya kamu HEBOH, SEGAR, NGEUNAH deh!</desc>
     <icon src="https://iili.io/npv71Tb.jpg"/>
   </programme>
-  <programme start="20261216180000 +0700" stop="20261216220000 +0700" channel="Ardan">
+  <programme start="20261223180000 +0700" stop="20261223220000 +0700" channel="Ardan">
     <title>Riauw (Rikues Lah Yauw)</title>
     <desc>Program Request Primetime jam 6 sampai 10 malem bareng Iqbal yang muterin lagu lagu request Insan Muda via chat dan juga telepon. Selain request, RIAUW juga menyuguhkan konten cerita seram atau kisah kriminal di RIAUW Horror Story setiap Kamis dan rekomendasi lagu baru di RIAUW Anak Baru setiap Jumat.</desc>
     <icon src="https://iili.io/npv7VCQ.jpg"/>
   </programme>
-  <programme start="20261216220000 +0700" stop="20261217000000 +0700" channel="Ardan">
+  <programme start="20261223220000 +0700" stop="20261224000000 +0700" channel="Ardan">
     <title>Ardan Ngejamz</title>
     <desc>Di program yang satu ini kamu bukan cuma bisa tau info seputar musisi-musisi terbaik tapi kamu juga bakal denger dan lihat perform keren mereka</desc>
     <icon src="https://iili.io/np8bnYg.jpg"/>
   </programme>
-  <programme start="20261217000000 +0700" stop="20261217020000 +0700" channel="Ardan">
+  <programme start="20261224000000 +0700" stop="20261224020000 +0700" channel="Ardan">
     <title>Siliwangi (Siapin Selimut Wangi)</title>
     <desc>Tengah malem, sambil ngejemput rasa ngantuk, kamu bakal diajak buat curhat sambil diputerin lagu-lagu yang cool and lovely di SILIWANGI, Siapin Selimut Wangi.</desc>
     <icon src="https://iili.io/np8KXlR.jpg"/>
   </programme>
-  <programme start="20261217020000 +0700" stop="20261217040000 +0700" channel="Ardan">
+  <programme start="20261224020000 +0700" stop="20261224040000 +0700" channel="Ardan">
     <title>Cool and Lovely Tunes</title>
     <desc>Lagu-lagu cool and lovely yang nemenin kamu dini hari.</desc>
   </programme>
-  <programme start="20261217040000 +0700" stop="20261217050000 +0700" channel="Ardan">
+  <programme start="20261224040000 +0700" stop="20261224050000 +0700" channel="Ardan">
     <title>Nuansa Pagi</title>
     <desc>Nuansa Pagi hadir dari Senin-Sabtu jam 04:00-05:00 pagi, sebagai program rohani yang bertujuan menjadi program yang mengajak Insan Muda agar lebih bisa memahami agama dengan baik serta bisa berdiskusi bersama Ustad Ibnu atau Ustad Sofyan seputar agama.</desc>
     <icon src="https://iili.io/npv7WGV.jpg"/>
   </programme>
-  <programme start="20261217050000 +0700" stop="20261217060000 +0700" channel="Ardan">
+  <programme start="20261224050000 +0700" stop="20261224060000 +0700" channel="Ardan">
     <title>School and Lovely Show</title>
     <desc>Program mengawali pagi kamu Insan Muda ditemani squad dari Ardan School nih yang bakal kasih kamu info update seputar sekolahan dan update info lainnya juga request lagu kesukaan kamu pastinya.</desc>
     <icon src="https://iili.io/npv7j3P.jpg"/>
   </programme>
-  <programme start="20261217060000 +0700" stop="20261217090000 +0700" channel="Ardan">
+  <programme start="20261224060000 +0700" stop="20261224090000 +0700" channel="Ardan">
     <title>Cipaganti (Cinta Pagi di Bandung City)</title>
     <desc>Cipaganti program radio terbaik nih bareng Rara dan Gesa, bakal bikin pagi kamu lebih semangat.</desc>
     <icon src="https://iili.io/npv7lyu.jpg"/>
   </programme>
-  <programme start="20261217090000 +0700" stop="20261217120000 +0700" channel="Ardan">
+  <programme start="20261224090000 +0700" stop="20261224120000 +0700" channel="Ardan">
     <title>Ardanesia</title>
     <desc>Program request lagu berbahasa Indonesia selama 3 jam penuh. Bareng Awa, Naomi, Rein, Pamungkas atau Salma  bergantian setiap Senin-Jumat dijamin bikin pagi ke siang kamu fresh banget.</desc>
     <icon src="https://iili.io/npv7Y37.jpg"/>
   </programme>
-  <programme start="20261217120000 +0700" stop="20261217150000 +0700" channel="Ardan">
+  <programme start="20261224120000 +0700" stop="20261224150000 +0700" channel="Ardan">
     <title>LDR (Lunch Date Relationship)</title>
     <desc>Lunch Date Relationship, program request lagu berbahasa asing (Inggris–Korea) yang dijamin bikin seger menemani makan siang. Bareng Adin penyiar cantik setiap Senin-Jumat yang siap ngajakin kamu ngedate dengan lagu dan flash news seputaran showbiz luar negeri.</desc>
     <icon src="https://iili.io/npv7aa9.jpg"/>
   </programme>
-  <programme start="20261217150000 +0700" stop="20261217180000 +0700" channel="Ardan">
+  <programme start="20261224150000 +0700" stop="20261224180000 +0700" channel="Ardan">
     <title>Hegarmanah (Heboh Segar Ngeunah)</title>
     <desc>Program sore paling heboh di Bandung. Sore harinya kamu bakalan ditemenin sama dua penyiar yang bikin kamu gak berhenti ketawa. Pokoknya Dimasta dan Lintang siap bikin sore harinya kamu HEBOH, SEGAR, NGEUNAH deh!</desc>
     <icon src="https://iili.io/npv71Tb.jpg"/>
   </programme>
-  <programme start="20261217180000 +0700" stop="20261217220000 +0700" channel="Ardan">
+  <programme start="20261224180000 +0700" stop="20261224220000 +0700" channel="Ardan">
     <title>Riauw (Rikues Lah Yauw)</title>
     <desc>Program Request Primetime jam 6 sampai 10 malem bareng Iqbal yang muterin lagu lagu request Insan Muda via chat dan juga telepon. Selain request, RIAUW juga menyuguhkan konten cerita seram atau kisah kriminal di RIAUW Horror Story setiap Kamis dan rekomendasi lagu baru di RIAUW Anak Baru setiap Jumat.</desc>
     <icon src="https://iili.io/npv7VCQ.jpg"/>
   </programme>
-  <programme start="20261217220000 +0700" stop="20261218000000 +0700" channel="Ardan">
+  <programme start="20261224220000 +0700" stop="20261225000000 +0700" channel="Ardan">
     <title>Nightmare Side</title>
     <desc>Acara yang selalu ditunggu-tunggu. Nightmare Side, program siaran horor nomor satu yang mengangkat cerita berdasarkan pengalaman nyata Insan Muda. Tiap malam Jumat Dimasta bakal bawa kamu ke mimpi terburukmu.</desc>
     <icon src="https://iili.io/npSACps.jpg"/>
   </programme>
-  <programme start="20261218000000 +0700" stop="20261218020000 +0700" channel="Ardan">
+  <programme start="20261225000000 +0700" stop="20261225020000 +0700" channel="Ardan">
     <title>Siliwangi (Siapin Selimut Wangi)</title>
     <desc>Tengah malem, sambil ngejemput rasa ngantuk, kamu bakal diajak buat curhat sambil diputerin lagu-lagu yang cool and lovely di SILIWANGI, Siapin Selimut Wangi.</desc>
     <icon src="https://iili.io/np8KXlR.jpg"/>
   </programme>
-  <programme start="20261218020000 +0700" stop="20261218040000 +0700" channel="Ardan">
+  <programme start="20261225020000 +0700" stop="20261225040000 +0700" channel="Ardan">
     <title>Cool and Lovely Tunes</title>
     <desc>Lagu-lagu cool and lovely yang nemenin kamu dini hari.</desc>
   </programme>
-  <programme start="20261218040000 +0700" stop="20261218050000 +0700" channel="Ardan">
+  <programme start="20261225040000 +0700" stop="20261225050000 +0700" channel="Ardan">
     <title>Nuansa Pagi</title>
     <desc>Nuansa Pagi hadir dari Senin-Sabtu jam 04:00-05:00 pagi, sebagai program rohani yang bertujuan menjadi program yang mengajak Insan Muda agar lebih bisa memahami agama dengan baik serta bisa berdiskusi bersama Ustad Ibnu atau Ustad Sofyan seputar agama.</desc>
     <icon src="https://iili.io/npv7WGV.jpg"/>
   </programme>
-  <programme start="20261218050000 +0700" stop="20261218060000 +0700" channel="Ardan">
+  <programme start="20261225050000 +0700" stop="20261225060000 +0700" channel="Ardan">
     <title>School and Lovely Show</title>
     <desc>Program mengawali pagi kamu Insan Muda ditemani squad dari Ardan School nih yang bakal kasih kamu info update seputar sekolahan dan update info lainnya juga request lagu kesukaan kamu pastinya.</desc>
     <icon src="https://iili.io/npv7j3P.jpg"/>
   </programme>
-  <programme start="20261218060000 +0700" stop="20261218090000 +0700" channel="Ardan">
+  <programme start="20261225060000 +0700" stop="20261225090000 +0700" channel="Ardan">
     <title>Cipaganti (Cinta Pagi di Bandung City)</title>
     <desc>Cipaganti program radio terbaik nih bareng Rara dan Gesa, bakal bikin pagi kamu lebih semangat.</desc>
     <icon src="https://iili.io/npv7lyu.jpg"/>
@@ -373,267 +373,267 @@
     <desc>Wawasan adalah program dialog interaktif yang membahas beragam isu aktual dan topik pilihan yang dekat dengan kehidupan masyarakat. Didukung narasumber yang kompeten di bidangnya, program ini membuka ruang bagi pendengar untuk menyampaikan pendapat, berbagi pengalaman, dan berdiskusi secara langsung guna memperkaya wawasan bersama.</desc>
     <icon src="https://iili.io/nptJGRe.png"/>
   </programme>
-  <programme start="20261214090000 +0700" stop="20261214120000 +0700" channel="Suara Surabaya">
+  <programme start="20261221090000 +0700" stop="20261221120000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261214120000 +0700" stop="20261214130000 +0700" channel="Suara Surabaya">
+  <programme start="20261221120000 +0700" stop="20261221130000 +0700" channel="Suara Surabaya">
     <title>Healthy Lifestyle</title>
     <desc>Healthy Lifestyle adalah program talkshow kesehatan yang membahas berbagai topik seputar gaya hidup sehat, pencegahan penyakit, dan upaya menjaga kualitas hidup. Menghadirkan narasumber yang kompeten di bidang kesehatan serta melibatkan partisipasi aktif pendengar, program ini menyajikan informasi yang edukatif, praktis, dan relevan untuk kehidupan sehari-hari.</desc>
     <icon src="https://iili.io/nptJcf2.jpg"/>
   </programme>
-  <programme start="20261214130000 +0700" stop="20261214131500 +0700" channel="Suara Surabaya">
+  <programme start="20261221130000 +0700" stop="20261221131500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261214131500 +0700" stop="20261214190000 +0700" channel="Suara Surabaya">
+  <programme start="20261221131500 +0700" stop="20261221190000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261214190000 +0700" stop="20261214200000 +0700" channel="Suara Surabaya">
+  <programme start="20261221190000 +0700" stop="20261221200000 +0700" channel="Suara Surabaya">
     <title>Legal Talk</title>
     <desc>Legal Talk adalah program talkshow interaktif yang mengulas berbagai isu dan permasalahan hukum yang relevan dengan kehidupan masyarakat. Menghadirkan narasumber yang kompeten di bidang hukum serta melibatkan partisipasi aktif pendengar, program ini memberikan wawasan, edukasi, dan pemahaman hukum secara praktis dan mudah dipahami.</desc>
     <icon src="https://iili.io/nptJYil.jpg"/>
   </programme>
-  <programme start="20261214200000 +0700" stop="20261214220000 +0700" channel="Suara Surabaya">
+  <programme start="20261221200000 +0700" stop="20261221220000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261214220000 +0700" stop="20261215000000 +0700" channel="Suara Surabaya">
+  <programme start="20261221220000 +0700" stop="20261222000000 +0700" channel="Suara Surabaya">
     <title>Jazz Traffic</title>
     <desc>Jazz Traffic menghadirkan pilihan musik jazz dari berbagai era dan aliran untuk menemani suasana malam. Program ini menyajikan alunan jazz yang santai, hangat, dan berkualitas.</desc>
     <icon src="https://iili.io/nptJllS.jpg"/>
   </programme>
-  <programme start="20261215000000 +0700" stop="20261215001500 +0700" channel="Suara Surabaya">
+  <programme start="20261222000000 +0700" stop="20261222001500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261215001500 +0700" stop="20261215050000 +0700" channel="Suara Surabaya">
+  <programme start="20261222001500 +0700" stop="20261222050000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261215050000 +0700" stop="20261215053000 +0700" channel="Suara Surabaya">
+  <programme start="20261222050000 +0700" stop="20261222053000 +0700" channel="Suara Surabaya">
     <title>Renungan Fajar</title>
     <desc>Renungan Fajar adalah program perbincangan keislaman yang menemani pendengar mengawali pagi dengan pembahasan seputar ajaran Islam, nilai-nilai kehidupan, dan refleksi spiritual. Program ini menghadirkan inspirasi dan pencerahan untuk memulai hari dengan semangat dan keberkahan.</desc>
     <icon src="https://iili.io/nptJolI.png"/>
   </programme>
-  <programme start="20261215053000 +0700" stop="20261215060000 +0700" channel="Suara Surabaya">
+  <programme start="20261222053000 +0700" stop="20261222060000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261215060000 +0700" stop="20261215061500 +0700" channel="Suara Surabaya">
+  <programme start="20261222060000 +0700" stop="20261222061500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261215061500 +0700" stop="20261215070000 +0700" channel="Suara Surabaya">
+  <programme start="20261222061500 +0700" stop="20261222070000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261215070000 +0700" stop="20261215090000 +0700" channel="Suara Surabaya">
+  <programme start="20261222070000 +0700" stop="20261222090000 +0700" channel="Suara Surabaya">
     <title>Wawasan</title>
     <desc>Wawasan adalah program dialog interaktif yang membahas beragam isu aktual dan topik pilihan yang dekat dengan kehidupan masyarakat. Didukung narasumber yang kompeten di bidangnya, program ini membuka ruang bagi pendengar untuk menyampaikan pendapat, berbagi pengalaman, dan berdiskusi secara langsung guna memperkaya wawasan bersama.</desc>
     <icon src="https://iili.io/nptJGRe.png"/>
   </programme>
-  <programme start="20261215090000 +0700" stop="20261215130000 +0700" channel="Suara Surabaya">
+  <programme start="20261222090000 +0700" stop="20261222130000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261215130000 +0700" stop="20261215131500 +0700" channel="Suara Surabaya">
+  <programme start="20261222130000 +0700" stop="20261222131500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261215131500 +0700" stop="20261215190000 +0700" channel="Suara Surabaya">
+  <programme start="20261222131500 +0700" stop="20261222190000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261215190000 +0700" stop="20261215200000 +0700" channel="Suara Surabaya">
+  <programme start="20261222190000 +0700" stop="20261222200000 +0700" channel="Suara Surabaya">
     <title>Klinik Psikologi</title>
     <desc>Klinik Psikologi adalah program talkshow interaktif yang membahas berbagai topik seputar kesehatan mental, perkembangan psikologis, hubungan interpersonal, dan dinamika kehidupan sehari-hari. Menghadirkan narasumber yang kompeten di bidang psikologi serta melibatkan partisipasi aktif pendengar, program ini memberikan wawasan dan solusi praktis untuk mendukung kesejahteraan mental masyarakat.</desc>
     <icon src="https://iili.io/nptJTRn.jpg"/>
   </programme>
-  <programme start="20261215200000 +0700" stop="20261215220000 +0700" channel="Suara Surabaya">
+  <programme start="20261222200000 +0700" stop="20261222220000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261215220000 +0700" stop="20261216000000 +0700" channel="Suara Surabaya">
+  <programme start="20261222220000 +0700" stop="20261223000000 +0700" channel="Suara Surabaya">
     <title>Jazz Traffic</title>
     <desc>Jazz Traffic menghadirkan pilihan musik jazz dari berbagai era dan aliran untuk menemani suasana malam. Program ini menyajikan alunan jazz yang santai, hangat, dan berkualitas.</desc>
     <icon src="https://iili.io/nptJllS.jpg"/>
   </programme>
-  <programme start="20261216000000 +0700" stop="20261216001500 +0700" channel="Suara Surabaya">
+  <programme start="20261223000000 +0700" stop="20261223001500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261216001500 +0700" stop="20261216050000 +0700" channel="Suara Surabaya">
+  <programme start="20261223001500 +0700" stop="20261223050000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261216050000 +0700" stop="20261216053000 +0700" channel="Suara Surabaya">
+  <programme start="20261223050000 +0700" stop="20261223053000 +0700" channel="Suara Surabaya">
     <title>Renungan Fajar</title>
     <desc>Renungan Fajar adalah program perbincangan keislaman yang menemani pendengar mengawali pagi dengan pembahasan seputar ajaran Islam, nilai-nilai kehidupan, dan refleksi spiritual. Program ini menghadirkan inspirasi dan pencerahan untuk memulai hari dengan semangat dan keberkahan.</desc>
     <icon src="https://iili.io/nptJolI.png"/>
   </programme>
-  <programme start="20261216053000 +0700" stop="20261216060000 +0700" channel="Suara Surabaya">
+  <programme start="20261223053000 +0700" stop="20261223060000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261216060000 +0700" stop="20261216061500 +0700" channel="Suara Surabaya">
+  <programme start="20261223060000 +0700" stop="20261223061500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261216061500 +0700" stop="20261216070000 +0700" channel="Suara Surabaya">
+  <programme start="20261223061500 +0700" stop="20261223070000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261216070000 +0700" stop="20261216090000 +0700" channel="Suara Surabaya">
+  <programme start="20261223070000 +0700" stop="20261223090000 +0700" channel="Suara Surabaya">
     <title>Wawasan</title>
     <desc>Wawasan adalah program dialog interaktif yang membahas beragam isu aktual dan topik pilihan yang dekat dengan kehidupan masyarakat. Didukung narasumber yang kompeten di bidangnya, program ini membuka ruang bagi pendengar untuk menyampaikan pendapat, berbagi pengalaman, dan berdiskusi secara langsung guna memperkaya wawasan bersama.</desc>
     <icon src="https://iili.io/nptJGRe.png"/>
   </programme>
-  <programme start="20261216090000 +0700" stop="20261216130000 +0700" channel="Suara Surabaya">
+  <programme start="20261223090000 +0700" stop="20261223130000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261216130000 +0700" stop="20261216131500 +0700" channel="Suara Surabaya">
+  <programme start="20261223130000 +0700" stop="20261223131500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261216131500 +0700" stop="20261216190000 +0700" channel="Suara Surabaya">
+  <programme start="20261223131500 +0700" stop="20261223190000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261216190000 +0700" stop="20261216200000 +0700" channel="Suara Surabaya">
+  <programme start="20261223190000 +0700" stop="20261223200000 +0700" channel="Suara Surabaya">
     <title>Muda Luar Biasa</title>
     <desc>Muda Luar Biasa adalah program talkshow inspiratif yang menghadirkan generasi muda berprestasi dari berbagai bidang untuk berbagi pengalaman, ide, dan kisah sukses mereka. Melalui perbincangan yang ringan dan penuh inspirasi, program ini mendorong pendengar untuk berkarya, berinovasi, dan memberikan dampak positif bagi lingkungan sekitarnya.</desc>
     <icon src="https://iili.io/nptJuNs.jpg"/>
   </programme>
-  <programme start="20261216200000 +0700" stop="20261216220000 +0700" channel="Suara Surabaya">
+  <programme start="20261223200000 +0700" stop="20261223220000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261216220000 +0700" stop="20261217000000 +0700" channel="Suara Surabaya">
+  <programme start="20261223220000 +0700" stop="20261224000000 +0700" channel="Suara Surabaya">
     <title>Jazz Traffic</title>
     <desc>Jazz Traffic menghadirkan pilihan musik jazz dari berbagai era dan aliran untuk menemani suasana malam. Program ini menyajikan alunan jazz yang santai, hangat, dan berkualitas.</desc>
     <icon src="https://iili.io/nptJllS.jpg"/>
   </programme>
-  <programme start="20261217000000 +0700" stop="20261217001500 +0700" channel="Suara Surabaya">
+  <programme start="20261224000000 +0700" stop="20261224001500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261217001500 +0700" stop="20261217050000 +0700" channel="Suara Surabaya">
+  <programme start="20261224001500 +0700" stop="20261224050000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261217050000 +0700" stop="20261217053000 +0700" channel="Suara Surabaya">
+  <programme start="20261224050000 +0700" stop="20261224053000 +0700" channel="Suara Surabaya">
     <title>Renungan Fajar</title>
     <desc>Renungan Fajar adalah program perbincangan keislaman yang menemani pendengar mengawali pagi dengan pembahasan seputar ajaran Islam, nilai-nilai kehidupan, dan refleksi spiritual. Program ini menghadirkan inspirasi dan pencerahan untuk memulai hari dengan semangat dan keberkahan.</desc>
     <icon src="https://iili.io/nptJolI.png"/>
   </programme>
-  <programme start="20261217053000 +0700" stop="20261217060000 +0700" channel="Suara Surabaya">
+  <programme start="20261224053000 +0700" stop="20261224060000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261217060000 +0700" stop="20261217061500 +0700" channel="Suara Surabaya">
+  <programme start="20261224060000 +0700" stop="20261224061500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261217061500 +0700" stop="20261217070000 +0700" channel="Suara Surabaya">
+  <programme start="20261224061500 +0700" stop="20261224070000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261217070000 +0700" stop="20261217090000 +0700" channel="Suara Surabaya">
+  <programme start="20261224070000 +0700" stop="20261224090000 +0700" channel="Suara Surabaya">
     <title>Wawasan</title>
     <desc>Wawasan adalah program dialog interaktif yang membahas beragam isu aktual dan topik pilihan yang dekat dengan kehidupan masyarakat. Didukung narasumber yang kompeten di bidangnya, program ini membuka ruang bagi pendengar untuk menyampaikan pendapat, berbagi pengalaman, dan berdiskusi secara langsung guna memperkaya wawasan bersama.</desc>
     <icon src="https://iili.io/nptJGRe.png"/>
   </programme>
-  <programme start="20261217090000 +0700" stop="20261217130000 +0700" channel="Suara Surabaya">
+  <programme start="20261224090000 +0700" stop="20261224130000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261217130000 +0700" stop="20261217131500 +0700" channel="Suara Surabaya">
+  <programme start="20261224130000 +0700" stop="20261224131500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261217131500 +0700" stop="20261217190000 +0700" channel="Suara Surabaya">
+  <programme start="20261224131500 +0700" stop="20261224190000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261217190000 +0700" stop="20261217200000 +0700" channel="Suara Surabaya">
+  <programme start="20261224190000 +0700" stop="20261224200000 +0700" channel="Suara Surabaya">
     <title>Lazuardi</title>
     <desc>Lazuardi adalah program talkshow inspiratif yang menghadirkan tokoh-tokoh dari berbagai bidang untuk berbagi pengalaman, gagasan, dan perjalanan hidup yang penuh makna. Melalui perbincangan yang hangat dan mendalam, program ini memberikan wawasan serta inspirasi bagi pendengar dalam menghadapi tantangan dan meraih tujuan hidup.</desc>
     <icon src="https://iili.io/nptJ5xf.jpg"/>
   </programme>
-  <programme start="20261217200000 +0700" stop="20261217220000 +0700" channel="Suara Surabaya">
+  <programme start="20261224200000 +0700" stop="20261224220000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261217220000 +0700" stop="20261218000000 +0700" channel="Suara Surabaya">
+  <programme start="20261224220000 +0700" stop="20261225000000 +0700" channel="Suara Surabaya">
     <title>Jazz Traffic</title>
     <desc>Jazz Traffic menghadirkan pilihan musik jazz dari berbagai era dan aliran untuk menemani suasana malam. Program ini menyajikan alunan jazz yang santai, hangat, dan berkualitas.</desc>
     <icon src="https://iili.io/nptJllS.jpg"/>
   </programme>
-  <programme start="20261218000000 +0700" stop="20261218001500 +0700" channel="Suara Surabaya">
+  <programme start="20261225000000 +0700" stop="20261225001500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261218001500 +0700" stop="20261218050000 +0700" channel="Suara Surabaya">
+  <programme start="20261225001500 +0700" stop="20261225050000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261218050000 +0700" stop="20261218053000 +0700" channel="Suara Surabaya">
+  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="Suara Surabaya">
     <title>Renungan Fajar</title>
     <desc>Renungan Fajar adalah program perbincangan keislaman yang menemani pendengar mengawali pagi dengan pembahasan seputar ajaran Islam, nilai-nilai kehidupan, dan refleksi spiritual. Program ini menghadirkan inspirasi dan pencerahan untuk memulai hari dengan semangat dan keberkahan.</desc>
     <icon src="https://iili.io/nptJolI.png"/>
   </programme>
-  <programme start="20261218053000 +0700" stop="20261218060000 +0700" channel="Suara Surabaya">
+  <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261218060000 +0700" stop="20261218061500 +0700" channel="Suara Surabaya">
+  <programme start="20261225060000 +0700" stop="20261225061500 +0700" channel="Suara Surabaya">
     <title>Berita Suara Surabaya</title>
     <desc>Berita Suara Surabaya menghadirkan rangkuman berita terkini dalam format singkat, padat, dan informatif. Dalam durasi 15 menit, program ini menyajikan perkembangan terbaru seputar peristiwa lokal, nasional, maupun internasional untuk membantu pendengar tetap terhubung dengan informasi penting setiap hari.</desc>
     <icon src="https://iili.io/nptJ0U7.jpg"/>
   </programme>
-  <programme start="20261218061500 +0700" stop="20261218073000 +0700" channel="Suara Surabaya">
+  <programme start="20261225061500 +0700" stop="20261225073000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
   </programme>
-  <programme start="20261218073000 +0700" stop="20261218090000 +0700" channel="Suara Surabaya">
+  <programme start="20261225073000 +0700" stop="20261225090000 +0700" channel="Suara Surabaya">
     <title>Semanggi Suroboyo</title>
     <desc>Semanggi Suroboyo adalah program talkshow yang menghadirkan perwakilan Pemerintah Kota Surabaya untuk membahas berbagai layanan publik, kebijakan, dan program pembangunan kota. Melalui dialog yang informatif dan interaktif, program ini menjadi sarana bagi masyarakat untuk memperoleh informasi terkini sekaligus memahami berbagai upaya pemerintah dalam meningkatkan pelayanan kepada warga.</desc>
     <icon src="https://iili.io/nptJIHX.png"/>
@@ -768,7 +768,7 @@
     <desc>Memorabilia adalah program musik nostalgia yang menghadirkan deretan lagu-lagu lawas dari berbagai era untuk menghidupkan kembali kenangan indah masa lalu. Dengan pilihan musik yang akrab di telinga, program ini mengajak pendengar bernostalgia sambil menikmati karya-karya klasik yang tetap dikenang sepanjang waktu.</desc>
     <icon src="https://iili.io/nptJfov.png"/>
   </programme>
-  <programme start="20261220220000 +0700" stop="20261214000000 +0700" channel="Suara Surabaya">
+  <programme start="20261220220000 +0700" stop="20261221000000 +0700" channel="Suara Surabaya">
     <title>Kelana Kota</title>
     <desc>Kelana Kota adalah program interaktif yang menghadirkan informasi terkini seputar kondisi perkotaan di Surabaya dan sekitarnya. Melalui partisipasi aktif pendengar, program ini menjadi ruang berbagi informasi mengenai lalu lintas, fasilitas umum, layanan publik, hingga berbagai dinamika kota yang bermanfaat bagi masyarakat.</desc>
     <icon src="https://iili.io/nptJEJ9.jpg"/>
